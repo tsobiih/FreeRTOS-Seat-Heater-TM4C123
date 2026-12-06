@@ -1,0 +1,19 @@
+<?xml version="1.0" ?>
+<simulation duration="10000000000" cycles_per_ms="1000000" etm="wcet">
+	<sched overhead="0" overhead_activate="0" overhead_terminate="0" class="simso.schedulers.FP"/>
+	<caches memory_access_time="100"/>
+	<processors>
+		<processor name="TM4C123GH6PM" id="1" cl_overhead="0" cs_overhead="0" speed="1.0"/>
+	</processors>
+	<tasks>
+		<field name="priority" type="int"/>
+		<task priority="4" name="BtnDrv" id="1" task_type="Periodic" abort_on_miss="no" period="50" activationDate="0" list_activation_dates="" deadline="50" base_cpi="1.0" instructions="0" mix="0.5" WCET="1" ACET="0" preemption_cost="0" et_stddev="0"/>
+		<task priority="4" name="BtnPsg" id="2" task_type="Periodic" abort_on_miss="no" period="50" activationDate="0" list_activation_dates="" deadline="50" base_cpi="1.0" instructions="0" mix="0.5" WCET="1" ACET="0" preemption_cost="0" et_stddev="0"/>
+		<task priority="3" name="TempMeas" id="3" task_type="Periodic" abort_on_miss="no" period="100" activationDate="0" list_activation_dates="" deadline="100" base_cpi="1.0" instructions="0" mix="0.5" WCET="1" ACET="0" preemption_cost="0" et_stddev="0"/>
+		<task priority="3" name="Diag" id="4" task_type="Periodic" abort_on_miss="no" period="100" activationDate="0" list_activation_dates="" deadline="100" base_cpi="1.0" instructions="0" mix="0.5" WCET="1" ACET="0" preemption_cost="0" et_stddev="0"/>
+		<task priority="2" name="HeaterDrv" id="5" task_type="Periodic" abort_on_miss="no" period="50" activationDate="0" list_activation_dates="" deadline="50" base_cpi="1.0" instructions="0" mix="0.5" WCET="1" ACET="0" preemption_cost="0" et_stddev="0"/>
+		<task priority="2" name="HeaterPsg" id="6" task_type="Periodic" abort_on_miss="no" period="50" activationDate="0" list_activation_dates="" deadline="50" base_cpi="1.0" instructions="0" mix="0.5" WCET="1" ACET="0" preemption_cost="0" et_stddev="0"/>
+		<task priority="1" name="Display" id="7" task_type="Periodic" abort_on_miss="no" period="1000" activationDate="0" list_activation_dates="" deadline="1000" base_cpi="1.0" instructions="0" mix="0.5" WCET="20" ACET="0" preemption_cost="0" et_stddev="0"/>
+		<task priority="1" name="RunTime" id="8" task_type="Periodic" abort_on_miss="no" period="5000" activationDate="0" list_activation_dates="" deadline="5000" base_cpi="1.0" instructions="0" mix="0.5" WCET="284" ACET="0" preemption_cost="0" et_stddev="0"/>
+	</tasks>
+</simulation>

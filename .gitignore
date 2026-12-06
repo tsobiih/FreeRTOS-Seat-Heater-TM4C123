@@ -1,0 +1,32 @@
+cat > .gitignore << 'EOF'
+# Build outputs
+Debug/
+Release/
+Objects/
+Listings/
+*.o
+*.d
+*.axf
+*.out
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.crf
+*.dep
+*.htm
+*.lnp
+*.sct
+
+# IDE user files (Keil / CCS)
+*.uvguix.*
+*.uvoptx
+.launches/
+.settings/
+*.bak
+
+# OS
+Thumbs.db
+.DS_Store
+EOF
